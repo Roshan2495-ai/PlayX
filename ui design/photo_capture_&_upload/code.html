@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Photo Capture &amp; Upload</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-[800px] max-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-hidden">
+<!-- Screen 1: Camera View -->
+<div class="absolute inset-0 flex flex-col justify-between bg-black z-10">
+<!-- Background Image Camera View -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A blurred background image of a school event, suggesting a photo is about to be taken." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBW6xRr1H0tarp7EaY_88VleK_ihUTPqVwZaxkeYV1VMUu7SIMoq6VnYqh2O9MzkPdh4zaLTH_0FVB0DrPsEQpIfo-HFrHi5LJX7_wZqlniLpRNQNp7PTW6hRRc9RXvpddrxVB3dpdsgiYdTDGZe4mD2FRBss-hekuZvgtXF_t4-v1kLWmf_vmY9wxIPNCV3TJeE_pxrd9Vy8d1RivPxZ4nlHyPm9wKURWT11n6_FJivJiLRVlC0MiQ-nipE3VCD5zau-tRjIoQa3Y');"></div>
+<!-- Top App Bar -->
+<div class="relative z-20">
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-white text-[28px]">close</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Photo Booth</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-[28px]">flash_on</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Camera Controls -->
+<div class="relative z-20 pb-10">
+<div class="flex items-center justify-center gap-6 p-4">
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white">
+<span class="material-symbols-outlined text-inherit text-[24px]">photo_library</span>
+</button>
+<button class="flex shrink-0 items-center justify-center rounded-full size-20 border-4 border-white bg-transparent text-white">
+<div class="bg-white rounded-full size-16"></div>
+</button>
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white">
+<span class="material-symbols-outlined text-inherit text-[24px]">flip_camera_ios</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Screen 2: Preview Photo -->
+<div class="absolute inset-0 flex flex-col justify-between bg-black z-20">
+<!-- Background Image Preview -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A photo of smiling students at a school fest." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDMhM6GvEyK0SmFsTCnUNgwfB_MLV9JuRpcHycAgz_j01tc8OycH1ToBiqlLL7SQUGW5fXD1ifXoi7q4OZpHtZ4b4SL3Leh_Ie3ald3-lUac6hiQCvOE3Bm8ima4pX_iZc62IV-iFZ1BhYHwybZvdg6mzkuTsr37LOvVVG_csiEErAOEjdg3rE7utXehZ7CUdgze-Y7U5jc_WtjTSrPr4KRJKnn_6Balm--iMLay6t0BOoKHxmIc-ITSAYHTZ4yfdT3NpwUkGgFGao');"></div>
+<!-- Bottom Controls for Preview -->
+<div class="relative z-30 mt-auto pb-10">
+<div class="flex flex-1 gap-4 px-4 py-3 justify-between">
+<button class="flex w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-background-light/90 dark:bg-background-dark/90 text-gray-800 dark:text-gray-200 text-base font-bold leading-normal tracking-[0.015em] backdrop-blur-sm">
+<span class="truncate">Retake</span>
+</button>
+<button class="flex w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Use Photo</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Screen 3: Uploading -->
+<div class="absolute inset-0 flex flex-col justify-center bg-black/50 backdrop-blur-md z-30 p-8">
+<div class="flex flex-col gap-4">
+<div class="flex gap-6 justify-between"><p class="text-white text-lg font-medium leading-normal">Uploading...</p></div>
+<div class="rounded-full bg-white/20 h-2.5">
+<div class="h-2.5 rounded-full bg-primary" style="width: 45%;"></div>
+</div>
+</div>
+</div>
+<!-- Screen 4: Success State -->
+<div class="absolute inset-0 flex flex-col justify-center items-center bg-black/50 backdrop-blur-md z-40 p-8">
+<div class="flex flex-col items-center gap-6 bg-background-light dark:bg-background-dark p-8 rounded-xl shadow-2xl max-w-sm w-full">
+<div class="flex justify-center items-center bg-[#fef9c3] rounded-full size-24">
+<span class="text-5xl">🎉</span>
+</div>
+<div class="flex max-w-[480px] flex-col items-center gap-2">
+<p class="text-gray-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] text-center">Photo Submitted!</p>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-normal max-w-[480px] text-center">Waiting for hourly winner result.</p>
+</div>
+<button class="flex w-full min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-4 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Done</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

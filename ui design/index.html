@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayX - UI Design Index</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FFC300',
+                        'dark-bg': '#1D1A13',
+                    },
+                    fontFamily: {
+                        display: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .screen-card {
+            transition: all 0.3s ease;
+        }
+
+        .screen-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(255, 195, 0, 0.15);
+        }
+    </style>
+</head>
+
+<body class="font-display bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
+    <!-- Hero Header -->
+    <header class="bg-gradient-to-r from-dark-bg to-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 py-16">
+            <div class="text-center">
+                <div class="inline-flex items-center justify-center mb-6">
+                    <div class="bg-gradient-to-br from-primary to-amber-400 rounded-3xl p-6 shadow-2xl">
+                        <span class="material-symbols-outlined text-6xl text-dark-bg">photo_library</span>
+                    </div>
+                </div>
+                <h1 class="text-5xl font-bold mb-4">
+                    Play<span class="text-primary">X</span> UI Design
+                </h1>
+                <p class="text-xl text-gray-300 mb-2">Complete Mobile App Design System</p>
+                <p class="text-gray-400">React Native + Expo + Firebase</p>
+
+                <div class="flex items-center justify-center space-x-4 mt-8">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 text-sm">
+                        <span class="text-primary font-bold">11</span> Screens
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 text-sm">
+                        <span class="text-primary font-bold">50+</span> Components
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 text-sm">
+                        Version <span class="text-primary font-bold">1.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <!-- Quick Links -->
+        <div class="grid md:grid-cols-2 gap-6 mb-12">
+            <a href="component_library.html"
+                class="screen-card bg-gradient-to-br from-primary to-amber-400 rounded-2xl p-8 text-dark-bg group">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="material-symbols-outlined text-5xl">widgets</span>
+                    <span
+                        class="material-symbols-outlined text-2xl group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Component Library</h3>
+                <p class="text-dark-bg/80">View all reusable UI components and design tokens</p>
+            </a>
+
+            <a href="README.md" class="screen-card bg-white rounded-2xl p-8 border border-gray-200 group">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="material-symbols-outlined text-5xl text-gray-700">description</span>
+                    <span
+                        class="material-symbols-outlined text-2xl text-gray-700 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">Documentation</h3>
+                <p class="text-gray-600">Read the complete design system documentation</p>
+            </a>
+        </div>
+
+        <!-- Parent App Screens -->
+        <section class="mb-12">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-blue-500 rounded-xl p-2">
+                    <span class="material-symbols-outlined text-white text-2xl">person</span>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900">Parent App Screens</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Splash Screen -->
+                <a href="splash_screen/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-dark-bg h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">rocket_launch</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Splash Screen</h3>
+                        <p class="text-gray-600 text-sm mb-4">App loading screen with PlayX logo and animations</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Welcome & Auth -->
+                <a href="welcome_&_authentication/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div
+                        class="bg-gradient-to-br from-red-100 via-blue-100 to-green-100 h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-gray-700 text-6xl">login</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Welcome & Authentication</h3>
+                        <p class="text-gray-600 text-sm mb-4">Login and registration with colorful design</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Profile Picture Upload -->
+                <a href="profile_picture_upload/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-gray-50 h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">account_circle</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Profile Picture Upload</h3>
+                        <p class="text-gray-600 text-sm mb-4">Avatar selection and upload interface</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Home Screen -->
+                <a href="home_screen_-_parent_app/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-gray-50 h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">home</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">Home
+                            Screen</h3>
+                        <p class="text-gray-600 text-sm mb-4">Main dashboard with upload button and photo grid</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Photo Capture & Upload -->
+                <a href="photo_capture_&_upload/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-black h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">photo_camera</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Photo Capture & Upload</h3>
+                        <p class="text-gray-600 text-sm mb-4">Camera interface and upload flow</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- My Photos Page -->
+                <a href="my_photos_page/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-gray-50 h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">photo_library</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">My
+                            Photos Page</h3>
+                        <p class="text-gray-600 text-sm mb-4">Grid view of user's uploaded photos</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- My Profile -->
+                <a href="my_profile_screen/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-gray-50 h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">manage_accounts</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">My
+                            Profile Screen</h3>
+                        <p class="text-gray-600 text-sm mb-4">User profile management and settings</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Admin Screens -->
+        <section class="mb-12">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="bg-gradient-to-br from-primary to-amber-400 rounded-xl p-2">
+                    <span class="material-symbols-outlined text-dark-bg text-2xl">admin_panel_settings</span>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900">Admin Screens</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Admin Login -->
+                <a href="admin_login/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-dark-bg h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">lock</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Admin Login</h3>
+                        <p class="text-gray-600 text-sm mb-4">Secure admin authentication</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Admin Dashboard -->
+                <a href="admin_dashboard/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-dark-bg h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">dashboard</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Admin Dashboard</h3>
+                        <p class="text-gray-600 text-sm mb-4">Central admin control panel</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Select Visible Photos -->
+                <a href="admin_photo_selection/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-dark-bg h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">check_box</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            Select Visible Photos</h3>
+                        <p class="text-gray-600 text-sm mb-4">Choose photos for TV display</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- TV Presentation Mode -->
+                <a href="tv_presentation_mode/code.html" target="_blank"
+                    class="screen-card bg-white rounded-2xl overflow-hidden border border-gray-200 group">
+                    <div class="bg-dark-bg h-48 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-primary text-6xl">tv</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-primary transition-colors">TV
+                            Presentation Mode</h3>
+                        <p class="text-gray-600 text-sm mb-4">Full-screen photo gallery</p>
+                        <div class="flex items-center text-primary text-sm font-semibold">
+                            <span>View Screen</span>
+                            <span
+                                class="material-symbols-outlined ml-2 text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Design System Info -->
+        <section class="bg-white rounded-2xl p-8 border border-gray-200">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">Design System Overview</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-3 flex items-center">
+                        <span class="material-symbols-outlined text-primary mr-2">palette</span>
+                        Color Palette
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-center">
+                            <div class="w-4 h-4 bg-primary rounded mr-2"></div>
+                            Primary Yellow (#FFC300)
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-4 h-4 bg-dark-bg rounded mr-2"></div>
+                            Dark Background (#1D1A13)
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-4 h-4 bg-gray-100 rounded border mr-2"></div>
+                            Light Background (#F7F7F7)
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-3 flex items-center">
+                        <span class="material-symbols-outlined text-primary mr-2">text_fields</span>
+                        Typography
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>Font: Poppins, Spline Sans</li>
+                        <li>Headings: 24px - 32px Bold</li>
+                        <li>Body: 14px - 16px Regular</li>
+                        <li>Small: 12px - 14px Regular</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-3 flex items-center">
+                        <span class="material-symbols-outlined text-primary mr-2">category</span>
+                        Components
+                    </h3>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>Buttons (Primary, Secondary, FAB)</li>
+                        <li>Input Fields (Text, Password)</li>
+                        <li>Cards (Photo, Stat, Action)</li>
+                        <li>Navigation (Tabs, Headers)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-bg text-white py-12 mt-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold mb-2">Play<span class="text-primary">X</span></h2>
+                <p class="text-gray-400 mb-6">School Annual Fest Photo Sharing App</p>
+                <div class="flex items-center justify-center space-x-6 text-sm text-gray-400">
+                    <span>React Native + Expo</span>
+                    <span>•</span>
+                    <span>Firebase Backend</span>
+                    <span>•</span>
+                    <span>Design v1.0</span>
+                </div>
+                <p class="text-gray-500 text-xs mt-6">© 2025 PlayX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

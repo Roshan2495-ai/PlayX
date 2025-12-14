@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home Screen - Parent App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2b8cee",
+              "accent": "#FFD60A",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101922",
+              "text-light": "#333333",
+              "text-dark": "#E9ECEF",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        font-size: 24px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12 border-2 border-primary/50" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwKjqXC2egfpRZCAKUxsZOgE8NLJZ-TJoU1dsXq5MT98Y0qfe7MolnGF4IleZhjNjj2aqJzZPAlMhbxDaep4efvzVZZHwhUSqP1ycsnRuBJgn6MG1bYja9WSGHpBNIDV2ktJ0jS9YFryzsrX22Q-bT-rR8FiQynKRUOdEb6CIsgqWY6dDnS4BgKLkJVW5u8Q9pbM6nvwFEdiCDzoKILPOHlIV4ko-y1ax4CsXAsAKxRwd388HUOwNZQUnRpNo7YZGLNaSL0JXQrkU");'></div>
+</div>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined text-text-light dark:text-text-dark">settings</span>
+</button>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="text-text-light dark:text-text-dark tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-6">Welcome, Parent 👋</h1>
+<!-- Main CTA Buttons -->
+<div class="px-4 py-8">
+<div class="flex px-4 py-3 justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-5 flex-1 bg-primary text-white gap-3 pl-5 text-lg font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-white">photo_camera</span>
+<span class="truncate">Take Photo</span>
+</button>
+</div>
+<div class="flex px-4 py-3 justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-4 flex-1 bg-transparent text-primary dark:text-primary text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Upload from Gallery</span>
+</button>
+</div>
+</div>
+<!-- Recent Uploads Section -->
+<div class="px-4">
+<div class="bg-white dark:bg-background-dark/50 rounded-lg p-4 shadow-sm">
+<h3 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] px-2 pb-4 pt-2">Recent Uploads</h3>
+<!-- Image Grid -->
+<div class="grid grid-cols-2 gap-4 px-2">
+<div class="aspect-square bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A child smiling at a school event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1oLBcI9g0nwpjBAwDNszzqkwYhE-G0Lb3GCyeyBB2sVxsVAjWuUQtfJnCqSsk3cusMBuW5ohMyJc5AxYM_0La7YQv0QiZ3qP5tB43RPxy7evPB1alkxAPrBOCXFeNb09-A-xq4igVwpWB0eV6pN870piC2bokcNfYwDCPzNBEskp7HIY8iEj_cPC0sh5vxm1l31ZWmUlrQzbKeM_OfMQ2WGV8sO2nCvNiHoVMJv6l_xoZIb69e0TE9qLM0Yer9GZRPPaws4u4LHM");'></div>
+<div class="aspect-square bg-center bg-no-repeat bg-cover rounded-lg" data-alt="Children participating in a school race" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkYxuDB-Rm5dE8fetsfJBfqA3NWxyCHPjmTXxXaIPnwDWuhoc4m705QsYNNRMErECULU5TvRNbJYXc4KAi2Mfoo1LXU-FGDKAE8sEM0jcWchHTdsfoWmcv5vDXmWt6FHOO-kV3gyL6WtyCbgkrJCWGWRZEDNGXQWXHafyb--b-DlBA7TRUnlp3wgy4-bpVD8ifAM26_Da-vgCAD5LbLkETCw4hldflVHZv2QH3K19n29Vlw9hRCD8Nq5pnFy-bDTsSn1Tryx9aIKw");'></div>
+<div class="aspect-square bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A group of kids painting together" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpxKive7XLfcWrfkDF6ct_xodME6IZYtzk1pt195BoOz7I2uZ-nS345WWxfj4loQgk1eSwwVltFu4Fkee6kAJx-aPEOjC207-UxX5gr0ISKalN2uZiNF432i8MTvPXOqF0AI7CcqiRlO9HaubOyhi8giBO7P0ErpYNWHAaav3eo_JOqCShgbxlbNyWp4LQCqfvxxK7hU3nHutDpaziAXs7fwE2MrtfLHz6scm3c5HG4By0_742g7KfMHKCGDm-C2f_eCRDqS0vaXg");'></div>
+<div class="aspect-square bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A kid holding a trophy at a school ceremony" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0ruP__v-EDh1QM-OntV4OzI62jbQ-kvf0rj3kUxhyNuTZC05ajIXrP9O2xIxuYCK9u2uMIKePvh1q-2FKD2-fftEz0YzN2uK7efRe-hpJNsB8ywoYtZAz4bbTO4lb9NO_NGG7T_j0T9qmA_DP7QfSv8VttquXBtQG8Y1Dhy5cFc-iLymuFOFpf2WdbloQdK8yVPYavEI0RgKz0QP-yYy0NkXShm0LMuB5BPHqeC7ffubGIjjp5f1b08g4qjwStoLjOwoSwrMvjkM");'></div>
+</div>
+<!-- View All Photos Button -->
+<div class="flex px-2 py-3 mt-4 justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 w-full bg-accent text-text-light gap-2 text-base font-bold leading-normal tracking-[0.015em] shadow-md shadow-accent/20">
+<span class="truncate">View All My Photos</span>
+</button>
+</div>
+</div>
+</div>
+<div class="h-10 bg-background-light dark:bg-background-dark"></div>
+</div>
+</body></html>

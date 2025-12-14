@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Photo Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 1,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f2b90d",
+            "background-light": "#f8f8f5",
+            "background-dark": "#221e10",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex size-12 shrink-0 items-center justify-center text-black dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-black dark:text-white">Select Visible Photos</h1>
+<div class="size-12 shrink-0"></div>
+</header>
+<main class="flex-1 px-4 pb-28 pt-2">
+<div class="grid grid-cols-[repeat(auto-fit,minmax(100px,1fr))] gap-3">
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Child smiling at a school event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsS0FQG7eJhwwxGQrfJh-o4JbBVAn0CRhJHHeDQcKgQDPQkb_MXTLlO9dYGfur3b6YgGFq_mDXMt3UPrmuBEEv3bY0VKVyaxFSA2YHaZXajzrrAIC1pdf-3d6aFhZS1wLkVUpMV088g31qaVMuMG-RZPRXh-jQ0XuCajcYIBmT1Qxl1IC5ikqOqcb8aJ86Y7BKXd0RvpZfETC3lZAjN8TNCdSXai7g1p8tl3uQF8GIxM5NhqyCl5OYJoHwsIjwKkUn3O8_ehkm1oA");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Family posing for a photo at a photo booth" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMLk7iHbeYi0Fxqc9f7JB4VXuPSM7EEsOk3eWRfDsyNvRe10AvIY8-meaP9kJW4vX2tXWd943vdxax-Ma7CU4L2p6h2Fr4HKyRd6vnYkia_snAean0QKBbnI0Ed6aO4u4ini1ELs8wsgr-24fUgJPA7WN35YOzjaTUygw97UMz1FW9uFFxAiR1V5tSdDT8k3v4WEC9-4OSUlr3yNH0JPVG3jlEpIMV4X3hundIMHkfd2-qloanl7jHT7egPOHr2iZdu-q4zsjk9tM");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Two children playing together at the school fest" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzZmrCeZ540qpOVekZIaladLdhMg0TSa2Z_T9ophABlxOy9XdRogLITGKJ2WLxB1nP6BIHeS3KQGgYtmRHn1GiLaQsuxyqT4_3tHjJRz_h2TTexVKzEWaFH2cZLA8DelyaLaUBcgz6oOYmNpYRIzRNO-fg5C54TsuYz93-0cshE41auiC8gjRI95cUnkt3aTmpFNXDtybaoEfBRS1qtY2oZImks-npd_eV3Ft7wbrShYZtZmek5TzT_6JEkNv1qyzIdIVWQ6aim6w");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Student receiving an award on stage" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMi0q2thoLk-qhVlDILedlkijE4Kp9usnhJcjVFG7QR9GPQtM522TJL0gNq4wM-Rui0x-cCGWwK7DafeGgUZTCiHwRVZMEIqtlphp7101dvpXi6KYQpznvLLJ5EbgiDZGd0b_oVCDsJZDTqWNs1WZyozHM9GtkcCLmAcrp723FzB0etnOECJxq_pV_B6c8qr0IZzOrGLeciL8WiTf3c-Gz9e8DxBkhrK9tWymqwiNfRZfZOlYSSgC07SlObTtQ_HcTy-pcDDDyV4Y");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Group of parents chatting at the event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCj6cRqSc4adjvMzpVGVTlScoebpWcF06GaaBW3wlk9YHMgOB-Bd75gQDc25JMtd6dSobVSUYvjv5M-XlPDcXIQ7uSBbI0ocGCRwmCz1fjJukjgdNwjru71ADRXHEcA9UnkX5awKa5e3LPmPhBJCbTU2VR7phLne7rh98SsUndpzhiy6wprZJ5gAqlz-xi7z_JxYppm_8qhOki-WnaKP-dxsOOJxWdJTsxQpqiEQlPPVIewFDqpeh05IKLS7h103wyEgsOdyPun7a4");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Close-up of a decorated photo booth prop" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoQv7sVV_jnBLQ_hAIMie93CeZ_biPjmDGZC9Di589RJOf2xYRwmroZ1sRqkjJ-SOhMdnNGxBgKm3hLwo6aGrdOriE9YnSnkC1nWbvW2CUtP9EIVtlttblmJwwYNKWA7G6nI2O6nvE23EuZNXWCFFvS1jLVaR1i6CxC5_Wfm_897qt9X-o3f23dJAoLJ-_9xxGtYAwNt1EBm0fp8481hptn3z42EvW2ed-xWmoh-bbvWWn-x180SAwtSFYVICLQdILfsiNMrdSoEU");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Children in costume for a school play" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfUC5V1Cu_IS1p9dDJAGIi24kOY9ShfZcXdYjcahJ-x5q9THMJkcZWtIUJyNVOjCfThBXoRhzFrmxNsvyBvjrXALP5f8fOMt33-XgtKrH5qnqma5oOM73S4nyISEHjm1vp9_p2lwm6nFlqyktgnScF6-vxtC6zvZQsNvueKGlmFLL_n1Xb8GkQ_QcCQAfjg7MVY7n0r4IuEEKgQeL-Fqrdnzb8T7OY6oJhlQVjlBVVHMt2bnXDfc6L8tiHvS-ACbKnjOzyNwYWrLQ");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Candid photo of a teacher interacting with students" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLk0kafzaFct_UVUxDWSX3-LBLJpcY099INkyUJAOwFlnWtNXaqLHj8LpC0jrNB7Vs_qsrkl0i6ZQKpb67UGsrJ51Gm6F19enCIjfBUqQUwSGRzHrYioh4mo6iU9Pn6w_lzbjFX6Sc7xHt1PgLmmsEjT5lYhxJj6A45hsheWQd7sS5sBQpCzihpCvkFAy_cwKeASwGekIspTKPvjpWpRINJb8QNS0Za-9BDKlRpdiDU1TlRvZQNa3Efho8MdgoFkI0MpNmgnUORAc");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="A brightly lit stage at the school annual fest" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAFInVCaKwBKgVVBjt-czdFLOOMY1-54EoBJc11i90vAQo2mzHBI-jhy4W6DZrlOPC4aXRZV4fNE8P9iO6T88XBOsKIm3u11tCzOSA4EsRHRnvPAyT_M-so4YCYQqRu8Vet13uBbj3jDrVd4NI6aACYVgcbnfTvsECaMDZI4BZj0ESoZqIAvA8Q5HGr3u4MCEPCjjZrFN_zNPixWZlVpP-BJKMKJyRs0EuxVy7p34XU9r-T0tqTfCtW7P6Sagdj6J-temWJJC5vJI");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Child holding a craft made at school" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBYCrhRaavV9ym95VeO04CmhQ7T3HDXWGvonbIsh-X1er6GC8IAFv3YijaRo9kwlyjYUV2FeJs3t37IBQAGt82ycr3ygZP0ZmiFIcZUTUDM_1pGuGsRy2BqYdguUmwL3R3SFaS04GgTSVioQcDxgm2nc1k_szXYztwcduhpWiN00QdYEvMcpZgFHUiXw8nenmTQD3lwj7ZQ6Hexwn6Nj6E_18M7BgokDtklW6ZSWcHmxn6QehxA8ikVn3tyI98GHS25-spgBuN5YrI");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Food stall at the school fest" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjsWyVc6pHthy8z-kICZgb0qLMLHdVhUk1KcDxElR1vIfWhL59YOuBafLJrjp85GWtzuJLW-iLBruoYZA2qUJeJqXyu_LbdUNR5pZHfsIU3lyY1-pKX-zi33QpgRCVredRsUzgc8YxQWrgPmjwS4ngP0ikk9vAjBUupNvtfMEIkNxRjsMlOEILzcRyFXd363FVtg4FdLYP5bFY981CaPq9ygRlJridvIus2MXGQJ3-NGiTyLefHkKwAPy59lOcwKS5lZ-U1bLjtnU");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white/50 bg-black/30 backdrop-blur-sm transition-all duration-200 group-hover:scale-110 group-hover:bg-black/50">
+</div>
+</div>
+<div class="group relative flex cursor-pointer flex-col gap-3">
+<div class="w-full overflow-hidden bg-center bg-no-repeat aspect-square bg-cover rounded" data-alt="Overview of the crowd at the school event" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQ5psQeVufuQvn-oZEYd8t5tqulwDeO8cCCdSBVRpqwzNaBeq1Cx9JU2UkJHnHLMiseWTA1srNy-Me3OWbFpv00UhSnzvhcv0yudSUZ49eRGKbMvCKG84wIgq1-e4q4RxOgB0nHQdGwJM8haGnrPjSbsWOH814q7ylpqlS9nxaoJN6utzhnqibcaQWEF4MvbInDTqPDUHOG8nTbULTj2qTUHsqMp6_PLJxdtG0quKsH_XK4tDftNWUrE3nXweD9tumOxw_3nBHgKo");'></div>
+<div class="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full border-2 border-white bg-primary transition-all duration-200 group-hover:scale-110">
+<span class="material-symbols-outlined text-sm text-background-dark">check</span>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 z-10">
+<div class="relative p-4 pb-4">
+<button class="absolute bottom-20 right-4 flex h-14 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-full bg-primary pl-5 pr-4 text-base font-bold leading-normal tracking-[0.015em] text-background-dark shadow-lg shadow-primary/30">
+<span class="truncate">Show to People</span>
+<span class="material-symbols-outlined text-2xl">arrow_forward</span>
+</button>
+<div class="flex h-16 w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full bg-white/70 p-2 text-black shadow-lg backdrop-blur-md dark:bg-black/70 dark:text-white">
+<div class="relative flex flex-1 items-center justify-center rounded-full bg-black/5 p-1 dark:bg-white/5">
+<button class="relative z-10 flex flex-1 flex-col items-center justify-center gap-0.5 rounded-full p-2 text-primary">
+<span class="material-symbols-outlined text-2xl">check_box</span>
+<span class="text-xs font-bold tracking-wide">Select</span>
+</button>
+<button class="relative z-10 flex flex-1 flex-col items-center justify-center gap-0.5 rounded-full p-2 opacity-60">
+<span class="material-symbols-outlined text-2xl">visibility</span>
+<span class="text-xs font-bold tracking-wide">Show</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

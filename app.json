@@ -1,0 +1,57 @@
+{
+    "expo": {
+        "name": "PlayX",
+        "slug": "playx",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "automatic",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#1D1A13"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.playx.app",
+            "infoPlist": {
+                "NSCameraUsageDescription": "PlayX needs access to your camera to take photos at the event.",
+                "NSPhotoLibraryUsageDescription": "PlayX needs access to your photo library to upload photos.",
+                "NSPhotoLibraryAddUsageDescription": "PlayX needs access to save photos to your library."
+            }
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#1D1A13"
+            },
+            "package": "com.playx.app",
+            "permissions": [
+                "android.permission.CAMERA",
+                "android.permission.READ_EXTERNAL_STORAGE",
+                "android.permission.WRITE_EXTERNAL_STORAGE",
+                "android.permission.READ_MEDIA_IMAGES"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow PlayX to access your camera to take photos."
+                }
+            ],
+            [
+                "expo-image-picker",
+                {
+                    "photosPermission": "Allow PlayX to access your photos to upload images."
+                }
+            ]
+        ]
+    }
+}

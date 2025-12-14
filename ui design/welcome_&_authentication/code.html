@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html class="light dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Welcome &amp; Authentication</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#FAC638", "background-light": "#f8f8f5", "background-dark": "#1a1a1a", "accent-yellow": "#FFD60A", red: {500: "#ef4444"}, orange: {500: "#f97316"}, green: {500: "#22c55e"}, blue: {500: "#3b82f6"}}, fontFamily: {display: "Spline Sans"}, borderRadius: {DEFAULT: "1rem", lg: "2rem", xl: "3rem", full: "9999px"}}}};</script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="absolute inset-0 z-0 h-full w-full bg-gradient-to-br from-red-500/10 via-blue-500/10 to-green-500/10 dark:from-red-900/20 dark:via-blue-900/20 dark:to-green-900/20">
+<div class="absolute -left-1/4 -top-1/4 h-96 w-96 rounded-full bg-red-500/10 blur-3xl dark:bg-red-500/20"></div>
+<div class="absolute -right-1/4 -top-1/4 h-96 w-96 rounded-full bg-blue-500/20 blur-3xl dark:bg-blue-500/30"></div>
+<div class="absolute -left-1/4 bottom-1/4 h-96 w-96 rounded-full bg-green-500/10 blur-3xl dark:bg-green-500/20"></div>
+<div class="absolute -right-1/4 bottom-1/4 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl dark:bg-orange-500/20"></div>
+</div>
+<div class="relative z-10">
+<div class="flex flex-col items-center justify-center p-4 pt-16">
+<div class="flex h-24 w-24 items-center justify-center rounded-xl bg-gradient-to-br from-blue-100 to-indigo-200 dark:from-blue-900/50 dark:to-indigo-900/50">
+<div class="flex h-20 w-20 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600">
+<span class="material-symbols-outlined text-5xl text-white">photo_camera</span>
+</div>
+</div>
+</div>
+<h1 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight px-4 text-center pb-2 pt-6">
+<span class="text-red-500">Ek</span><span class="text-green-500">-Asha</span> <span class="text-orange-500">Annual</span> <span class="text-blue-500">Fest</span> 2025
+</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pb-6 pt-1 px-4 text-center">Welcome! Sign in or create an account to get started.</p>
+<div class="flex px-4 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-slate-200/50 dark:bg-slate-800/50 backdrop-blur-sm p-1.5 shadow-inner">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-slate-900 has-[:checked]:shadow-md has-[:checked]:text-red-500 text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-all duration-300">
+<span class="truncate">Login</span>
+<input checked="" class="invisible w-0" name="auth-toggle" type="radio" value="Login"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-white has-[:checked]:dark:bg-slate-900 has-[:checked]:shadow-md has-[:checked]:text-red-500 text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal transition-all duration-300">
+<span class="truncate">Register</span>
+<input class="invisible w-0" name="auth-toggle" type="radio" value="Register"/>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-4 px-4 py-3">
+<label class="flex flex-col w-full">
+<p class="text-green-600 dark:text-green-400 text-sm font-medium leading-normal pb-2">Full Name</p>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-green-500 dark:text-green-400">person</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-green-500/50 border border-slate-300/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/50 backdrop-blur-sm focus:border-green-500 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 pl-12 pr-4 text-base font-normal leading-normal shadow-sm" placeholder="Enter your full name" type="text" value=""/>
+</div>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-orange-600 dark:text-orange-400 text-sm font-medium leading-normal pb-2">Phone Number</p>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-orange-500 dark:text-orange-400">phone</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-orange-500/50 border border-slate-300/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/50 backdrop-blur-sm focus:border-orange-500 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 pl-12 pr-4 text-base font-normal leading-normal shadow-sm" placeholder="Enter your phone number" type="tel" value=""/>
+</div>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-blue-600 dark:text-blue-400 text-sm font-medium leading-normal pb-2">Password</p>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-blue-500 dark:text-blue-400">lock</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-blue-500/50 border border-slate-300/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/50 backdrop-blur-sm focus:border-blue-500 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 pl-12 pr-4 text-base font-normal leading-normal shadow-sm" placeholder="Enter your password" type="password" value=""/>
+</div>
+</label>
+</div>
+<div class="flex justify-end px-4 pt-1 pb-4">
+<a class="text-sm font-medium text-red-500 hover:underline dark:text-red-400" href="#">Forgot Password?</a>
+</div>
+<div class="w-full px-4 py-2">
+<button class="flex h-14 w-full items-center justify-center gap-2 rounded-lg bg-red-500 text-base font-bold text-white shadow-lg shadow-red-500/30 transition-all hover:bg-red-600">
+                Register
+            </button>
+</div>
+<div class="flex items-center gap-4 px-4 py-4">
+<hr class="flex-grow border-slate-200/70 dark:border-slate-700/70"/>
+<span class="text-sm font-medium text-slate-500 dark:text-slate-400">OR</span>
+<hr class="flex-grow border-slate-200/70 dark:border-slate-700/70"/>
+</div>
+<div class="flex flex-col gap-4 px-4 pb-16">
+<button class="flex h-14 w-full items-center justify-center gap-3 rounded-lg border border-slate-300/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-800/50 backdrop-blur-sm text-base font-medium text-slate-900 dark:text-white shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-800">
+<svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.5714 12.2727C22.5714 11.4545 22.5 10.6364 22.3571 9.81818H12V14.4545H18.0714C17.7857 16.1364 16.8571 17.5795 15.3571 18.5455V21.1818H19.1429C21.3214 19.2386 22.5714 16.0227 22.5714 12.2727Z" fill="#4285F4"></path>
+<path d="M12 23C15.0714 23 17.7143 21.9773 19.6429 20.2273L15.8571 17.5909C14.8571 18.25 13.5357 18.6818 12 18.6818C9.07143 18.6818 6.60714 16.7386 5.67857 14.1023H1.78571V16.8182C3.71429 20.4773 7.5 23 12 23Z" fill="#34A853"></path>
+<path d="M5.67857 14.1023C5.46429 13.4318 5.35714 12.7273 5.35714 12C5.35714 11.2727 5.46429 10.5682 5.67857 9.89773V7.18182H1.78571C1.21429 8.36364 0.857143 9.65909 0.857143 11C0.857143 12.3409 1.21429 13.6364 1.78571 14.8182L5.67857 14.1023Z" fill="#FBBC05"></path>
+<path d="M12 5.31818C13.6786 5.31818 15.1786 5.89773 16.3571 6.98864L19.7143 3.72727C17.7143 1.81818 15.0714 0.727273 12 0.727273C7.5 0.727273 3.71429 3.25 1.78571 6.90909L5.67857 9.625C6.60714 7.26136 9.07143 5.31818 12 5.31818Z" fill="#EA4335"></path>
+</svg>
+                Continue with Google
+            </button>
+<button class="flex h-14 w-full items-center justify-center gap-3 rounded-lg border border-slate-300/70 dark:border-slate-700/70 bg-slate-900/90 dark:bg-white/90 backdrop-blur-sm text-base font-medium text-white dark:text-slate-900 shadow-sm transition-all hover:bg-slate-800 dark:hover:bg-slate-200">
+<svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.437 14.7342C17.437 14.8142 17.447 14.8942 17.457 14.9742C16.567 15.4242 15.547 15.6842 14.517 15.6842C13.557 15.6842 12.637 15.4542 11.837 15.0342C11.057 14.6142 10.427 13.9842 9.99703 13.2042C9.56703 12.4242 9.35703 11.5342 9.35703 10.5942C9.35703 9.47417 9.63703 8.51417 10.207 7.78417C10.777 7.05417 11.537 6.55417 12.427 6.33417C12.427 6.25417 12.427 6.17417 12.427 6.09417C12.427 5.14417 12.767 4.38417 13.407 3.79417C14.047 3.20417 14.827 2.90417 15.697 2.90417C16.567 2.90417 17.327 3.20417 17.937 3.79417C18.557 4.38417 18.887 5.14417 18.887 6.09417C18.887 6.17417 18.887 6.25417 18.887 6.33417C19.807 6.55417 20.577 7.05417 21.147 7.78417C21.717 8.51417 21.997 9.47417 21.997 10.5942C21.997 11.5342 21.787 12.4242 21.357 13.2042C20.927 13.9842 20.297 14.6142 19.497 15.0342C18.697 15.4542 17.777 15.6842 16.827 15.6842C15.827 15.6842 14.927 15.4542 14.117 15.0142C14.997 16.3242 15.437 17.8442 15.437 19.5342C15.437 20.2442 15.347 20.9442 15.177 21.6142C16.117 21.3642 17.037 20.8942 17.867 20.2442C18.707 19.5842 19.407 18.7542 19.927 17.8042C18.967 17.2242 18.227 16.4842 17.737 15.5842C17.587 15.2842 17.487 15.0042 17.437 14.7342Z" fill="currentColor"></path>
+<path d="M12.0029 23C10.7429 23 9.54293 22.75 8.40293 22.25C7.26293 21.75 6.24293 21.05 5.34293 20.15C4.44293 19.25 3.74293 18.23 3.24293 17.09C2.74293 15.95 2.49293 14.75 2.49293 13.5C2.49293 12.24 2.74293 11.04 3.24293 9.9C3.74293 8.76 4.44293 7.74 5.34293 6.84C6.24293 5.94 7.26293 5.24 8.40293 4.74C9.54293 4.24 10.7429 3.99 12.0029 3.99C12.2529 3.99 12.5129 4.01 12.7929 4.05C12.2929 4.6 11.8929 5.24 11.6029 5.95C11.3129 6.66 11.1629 7.42 11.1629 8.23C11.1629 8.86 11.2329 9.46 11.3729 10.02C11.5129 10.58 11.7229 11.11 11.9929 11.62C9.44293 11.95 7.50293 12.92 6.18293 14.53C4.86293 16.14 4.19293 17.99 4.19293 20.08C4.19293 20.3 4.20293 20.51 4.21293 20.72C4.78293 21.56 5.51293 22.25 6.38293 22.79C6.01293 22.18 5.83293 21.54 5.83293 20.88C5.83293 19.82 6.13293 18.9 6.73293 18.11C7.33293 17.32 8.09293 16.71 9.00293 16.29C9.32293 16.14 9.66293 16.03 10.0229 15.96C10.3829 15.89 10.7529 15.86 11.1429 15.86C11.4129 15.86 11.6929 15.88 11.9829 15.94C12.2729 16 12.5529 16.08 12.8229 16.2C12.5029 17.51 12.2629 18.9 12.1129 20.38C11.9629 21.86 11.8829 23.01 11.8829 23.82C11.9229 23.56 11.9629 23.29 12.0029 23Z" fill="currentColor"></path>
+</svg>
+                Continue with Apple
+            </button>
+</div>
+</div>
+</div>
+</body></html>
