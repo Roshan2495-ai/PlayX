@@ -28,7 +28,7 @@
                 "foregroundImage": "./assets/adaptive-icon.png",
                 "backgroundColor": "#1D1A13"
             },
-            "package": "com.playx.app",
+            "package": "com.roshanai.playx",
             "permissions": [
                 "android.permission.CAMERA",
                 "android.permission.READ_EXTERNAL_STORAGE",

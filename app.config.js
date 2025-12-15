@@ -1,36 +1,15 @@
 require('dotenv').config();
 
-module.exports = {
-    expo: {
-        name: "Playx",
-        slug: "playx",
-        version: "1.0.0",
-        orientation: "portrait",
-        icon: "./assets/icon.png",
-        userInterfaceStyle: "light",
-        splash: {
-            image: "./assets/splash.png",
-            resizeMode: "contain",
-            backgroundColor: "#ffffff"
-        },
-        assetBundlePatterns: [
-            "**/*"
-        ],
-        ios: {
-            supportsTablet: true
-        },
-        android: {
-            adaptiveIcon: {
-                foregroundImage: "./assets/adaptive-icon.png",
-                backgroundColor: "#ffffff"
-            }
-        },
-        web: {
-            favicon: "./assets/favicon.png"
-        },
+module.exports = ({ config }) => {
+    return {
+        ...config,
         extra: {
+            ...config.extra,
             supabaseUrl: process.env.EXPO_PUBLIC_SUPABASE_URL,
             supabaseAnonKey: process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY,
+            eas: {
+                projectId: "39552f14-1d54-4b70-b74f-373881a63b46"
+            }
         }
-    }
+    };
 };
